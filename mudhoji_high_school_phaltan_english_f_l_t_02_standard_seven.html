@@ -1,0 +1,1306 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MUDHOJI HIGH SCHOOL PHALTAN - English F.L.T. 02 (Standard - Seven)</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Inter & Noto Sans Devanagari -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+Devanagari:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', 'Noto Sans Devanagari', sans-serif;
+            background-color: #fdf2f8; /* Soft Light Pink Dashboard Background */
+            color: #111827; /* Dark Text for High Readability */
+        }
+        .pink-card {
+            background-color: #fce7f3;
+            border: 1.5px solid #f9a8d4;
+            box-shadow: 0 4px 14px rgba(74, 4, 78, 0.06);
+        }
+        .option-label {
+            background-color: #fdf2f8;
+            border-color: #f472b6;
+            transition: all 0.16s ease-in-out;
+        }
+        .option-label:hover {
+            background-color: #fbcfe8;
+            border-color: #db2777;
+        }
+        .option-selected {
+            background-color: #fbcfe8 !important;
+            border-color: #831843 !important;
+            box-shadow: 0 0 0 1.5px #831843;
+        }
+        input:checked + span {
+            font-weight: 700;
+            color: #4a044e;
+        }
+        @media print {
+            .no-print {
+                display: none !important;
+            }
+            body {
+                background-color: #ffffff;
+            }
+        }
+    </style>
+</head>
+<body class="min-h-screen pb-14 selection:bg-pink-300 selection:text-[#4a044e]">
+
+    <!-- Sticky Top Progress Header -->
+    <div class="sticky top-0 z-30 bg-[#fbcfe8]/95 backdrop-blur-md border-b border-pink-400 px-3 sm:px-5 py-2.5 shadow-sm no-print">
+        <div class="max-w-4xl mx-auto flex flex-wrap items-center justify-between gap-2">
+            <div class="flex items-center gap-2">
+                <span class="inline-block w-2.5 h-2.5 rounded-full bg-[#4a044e]"></span>
+                <span class="font-extrabold text-xs sm:text-sm text-[#4a044e] tracking-wide">
+                    MUDHOJI HIGH SCHOOL PHALTAN
+                </span>
+            </div>
+            <div class="flex items-center gap-2.5 text-xs sm:text-sm font-bold text-[#111827]">
+                <span id="solvedCounter" class="bg-[#fdf2f8] px-3 py-1 rounded-full border border-pink-400 text-[#4a044e]">
+                    Solved: 0 / 25
+                </span>
+                <span class="bg-[#4a044e] text-white px-3 py-1 rounded-full">
+                    Total Marks: 50
+                </span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Main Container -->
+    <main class="max-w-4xl mx-auto px-3 sm:px-6 pt-5">
+
+        <!-- School Banner & Student Details Form -->
+        <header class="pink-card rounded-2xl p-5 sm:p-7 mb-6 text-center relative overflow-hidden">
+            <div class="absolute top-0 left-0 w-full h-2 bg-gradient-to-r from-[#4a044e] via-[#be185d] to-[#4a044e]"></div>
+            <p class="text-xs sm:text-sm font-extrabold uppercase tracking-widest text-[#4a044e] mb-1">
+                Standard - Seven
+            </p>
+            <h1 class="text-2xl sm:text-3xl font-extrabold text-[#111827] tracking-tight">
+                MUDHOJI HIGH SCHOOL PHALTAN
+            </h1>
+            <div class="mt-2.5 inline-flex flex-wrap items-center justify-center gap-2 bg-[#fbcfe8] border border-pink-400 px-4 py-1.5 rounded-full">
+                <span class="text-base sm:text-lg font-extrabold text-[#4a044e]">English F.L.T. 02</span>
+                <span class="text-xs font-bold text-[#1f2937]">• Q. 1 to 25 (2 Marks Each)</span>
+            </div>
+
+            <!-- Blank Fields for Student's Name & Division -->
+            <div class="mt-6 grid grid-cols-1 sm:grid-cols-2 gap-4 text-left bg-[#fdf2f8] p-4 rounded-xl border border-pink-400">
+                <div>
+                    <label for="studentName" class="block text-xs sm:text-sm font-extrabold text-[#111827] mb-1">
+                        Student's Name (विद्यार्थ्याचे नाव) <span class="text-rose-700">*</span>
+                    </label>
+                    <input type="text" id="studentName" placeholder="Enter Student's Full Name..."
+                        class="w-full px-3.5 py-2.5 rounded-xl bg-white border border-pink-400 text-[#111827] font-semibold placeholder-gray-500 focus:outline-none focus:ring-2 focus:ring-[#4a044e] focus:border-transparent">
+                </div>
+                <div>
+                    <label for="studentDivision" class="block text-xs sm:text-sm font-extrabold text-[#111827] mb-1">
+                        Division (तुकडी) <span class="text-rose-700">*</span>
+                    </label>
+                    <input type="text" id="studentDivision" placeholder="Enter Division (e.g. A / B / C)..."
+                        class="w-full px-3.5 py-2.5 rounded-xl bg-white border border-pink-400 text-[#111827] font-semibold placeholder-gray-500 focus:outline-none focus:ring-2 focus:ring-[#4a044e] focus:border-transparent">
+                </div>
+            </div>
+
+            <!-- Test Instructions -->
+            <div class="mt-4 text-left text-xs sm:text-sm text-[#1f2937] bg-[#fdf2f8] rounded-xl p-3.5 border border-pink-300">
+                <p class="font-extrabold text-[#4a044e] mb-1">📌 महत्त्वाच्या सूचना (Instructions):</p>
+                <ul class="list-disc list-inside space-y-1">
+                    <li>सर्व <strong>२५ प्रश्न</strong> सोडवणे आवश्यक आहे. प्रत्येक प्रश्नासाठी <strong>२ गुण</strong> (एकूण ५० गुण) आहेत.</li>
+                    <li><strong>Q.2, Q.11 आणि Q.18</strong> मध्ये <strong>दोन अचूक पर्याय (checkboxes)</strong> निवडणे बंधनकारक आहे.</li>
+                    <li>टेस्ट सबमिट केल्यानंतर तुमचे <strong>गुण</strong>, <strong>चुकलेल्या प्रश्नांचे स्पष्टीकरण</strong> आणि तुम्ही <strong>कोणत्या टॉपिकमध्ये Weak आहात</strong> हे लगेच समजेल.</li>
+                </ul>
+            </div>
+        </header>
+
+        <!-- Custom Message Box (Replaces browser alert) -->
+        <div id="messageBox" class="hidden mb-5 bg-[#fce7f3] border-2 border-rose-600 text-[#111827] px-4 py-3.5 rounded-xl shadow-sm flex items-start justify-between gap-3">
+            <div class="flex items-start gap-2.5">
+                <span class="text-xl">⚠️</span>
+                <div>
+                    <p class="font-extrabold text-sm sm:text-base text-[#4a044e]" id="msgTitle">Required Information</p>
+                    <p class="text-xs sm:text-sm text-[#1f2937] mt-0.5" id="msgBody">Please enter Student's Name and Division.</p>
+                </div>
+            </div>
+            <button type="button" onclick="hideMessage()" class="text-[#4a044e] font-extrabold px-2 py-0.5 rounded hover:bg-[#fbcfe8]">✕</button>
+        </div>
+
+        <!-- ================= POST-SUBMISSION SCORECARD & WEAKNESS DASHBOARD ================= -->
+        <section id="resultDashboard" class="hidden space-y-6 mb-8">
+
+            <!-- Scorecard Summary Card -->
+            <div class="pink-card rounded-2xl p-5 sm:p-7 border-2 border-[#4a044e]">
+                <div class="flex flex-wrap items-center justify-between gap-3 border-b border-pink-300 pb-4">
+                    <div>
+                        <span class="text-xs font-extrabold uppercase tracking-wider text-[#4a044e]">Scholarship Practice Result</span>
+                        <h2 class="text-xl sm:text-2xl font-extrabold text-[#111827] mt-0.5" id="resName">Student Name</h2>
+                        <p class="text-xs sm:text-sm font-bold text-[#1f2937]" id="resDiv">Division: -</p>
+                    </div>
+                    <div>
+                        <span id="resGradeBadge" class="inline-block px-3.5 py-1.5 rounded-full text-xs sm:text-sm font-extrabold bg-[#fdf2f8] text-[#4a044e] border border-pink-400">
+                            Result Status
+                        </span>
+                    </div>
+                </div>
+
+                <!-- 4 Score Boxes -->
+                <div class="grid grid-cols-2 sm:grid-cols-4 gap-3 sm:gap-4 mt-5">
+                    <div class="bg-[#fdf2f8] p-3.5 rounded-xl border border-pink-400 text-center">
+                        <p class="text-xs font-extrabold text-[#1f2937] uppercase">Obtained Marks</p>
+                        <p class="text-2xl sm:text-3xl font-extrabold text-[#4a044e] mt-1">
+                            <span id="resScore">0</span><span class="text-base text-[#111827]">/50</span>
+                        </p>
+                    </div>
+                    <div class="bg-[#fdf2f8] p-3.5 rounded-xl border border-pink-400 text-center">
+                        <p class="text-xs font-extrabold text-[#1f2937] uppercase">Percentage</p>
+                        <p class="text-2xl sm:text-3xl font-extrabold text-[#111827] mt-1"><span id="resPercentage">0</span>%</p>
+                    </div>
+                    <div class="bg-[#fdf2f8] p-3.5 rounded-xl border border-emerald-600 text-center">
+                        <p class="text-xs font-extrabold text-emerald-900 uppercase">Correct (बरोबर)</p>
+                        <p class="text-2xl sm:text-3xl font-extrabold text-emerald-800 mt-1" id="resCorrect">0</p>
+                    </div>
+                    <div class="bg-[#fdf2f8] p-3.5 rounded-xl border border-rose-600 text-center">
+                        <p class="text-xs font-extrabold text-rose-900 uppercase">Wrong (चूक)</p>
+                        <p class="text-2xl sm:text-3xl font-extrabold text-rose-800 mt-1" id="resWrong">0</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Weak Topic Analysis Card -->
+            <div class="pink-card rounded-2xl p-5 sm:p-7">
+                <div class="flex items-center gap-2.5 mb-2">
+                    <span class="text-2xl">🎯</span>
+                    <div>
+                        <h3 class="text-lg sm:text-xl font-extrabold text-[#111827]">Weak Topic Analysis (कोणत्या टॉपिकवर भर द्यावा?)</h3>
+                        <p class="text-xs sm:text-sm text-[#1f2937]">तुमच्या उत्तरांनुसार खालील ४ मुख्य घटकांचे विश्लेषण केले आहे:</p>
+                    </div>
+                </div>
+
+                <!-- Dynamic Weak Topics Alert Box -->
+                <div id="weakTopicsContainer" class="mt-4"></div>
+
+                <!-- Topic-wise Performance Table -->
+                <div class="mt-5 overflow-x-auto rounded-xl border border-pink-400">
+                    <table class="w-full text-left border-collapse text-xs sm:text-sm">
+                        <thead>
+                            <tr class="bg-[#fbcfe8] text-[#111827] border-b border-pink-400">
+                                <th class="p-3 font-extrabold">Topic Name (घटक)</th>
+                                <th class="p-3 font-extrabold text-center">Total Qs</th>
+                                <th class="p-3 font-extrabold text-center">Correct</th>
+                                <th class="p-3 font-extrabold text-center">Accuracy</th>
+                                <th class="p-3 font-extrabold text-center">Status</th>
+                            </tr>
+                        </thead>
+                        <tbody id="topicTableBody" class="divide-y divide-pink-300 bg-[#fdf2f8]"></tbody>
+                    </table>
+                </div>
+
+                <!-- WhatsApp Share, Copy & Retake Buttons -->
+                <div class="mt-6 flex flex-wrap items-center justify-center gap-3 no-print">
+                    <button type="button" onclick="shareOnWhatsApp()"
+                        class="px-5 py-2.5 rounded-xl bg-[#15803d] hover:bg-[#166534] text-white font-bold text-sm shadow transition flex items-center gap-2">
+                        <span>📲 Share Result on WhatsApp</span>
+                    </button>
+                    <button type="button" onclick="copyResultText()"
+                        class="px-5 py-2.5 rounded-xl bg-[#4a044e] hover:bg-[#701a75] text-white font-bold text-sm shadow transition flex items-center gap-2">
+                        <span>📋 Copy Scorecard</span>
+                    </button>
+                    <button type="button" onclick="retakeQuiz()"
+                        class="px-5 py-2.5 rounded-xl bg-[#111827] hover:bg-black text-white font-bold text-sm shadow transition flex items-center gap-2">
+                        <span>🔄 Retake Test</span>
+                    </button>
+                </div>
+                <p id="copyToast" class="hidden text-center text-xs font-extrabold text-emerald-900 mt-2">
+                    ✅ निकाल कॉपी झाला आहे! आता तुम्ही व्हॉट्सअॅपवर पेस्ट करू शकता.
+                </p>
+            </div>
+
+            <!-- Filter Bar for Reviewing Answers -->
+            <div class="bg-[#fbcfe8] border border-pink-400 rounded-xl px-4 py-3 flex flex-wrap items-center justify-between gap-2">
+                <h3 class="text-base sm:text-lg font-extrabold text-[#111827]">📝 Answer Key & Explanations (स्पष्टीकरण)</h3>
+                <div class="flex items-center gap-2 no-print">
+                    <button type="button" id="filterAllBtn" onclick="filterQuestions('all')"
+                        class="px-3 py-1 rounded-lg text-xs font-extrabold bg-[#4a044e] text-white">
+                        All (25)
+                    </button>
+                    <button type="button" id="filterWrongBtn" onclick="filterQuestions('wrong')"
+                        class="px-3 py-1 rounded-lg text-xs font-extrabold bg-[#fdf2f8] text-[#4a044e] border border-pink-400">
+                        Wrong Only
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- ================= QUESTIONS LIST (1 TO 25) ================= -->
+        <form id="examForm" onsubmit="event.preventDefault(); evaluateQuiz();" class="space-y-5">
+            <div id="questionsWrapper" class="space-y-5"></div>
+
+            <!-- Submit Button Card -->
+            <div id="submitCard" class="pink-card rounded-2xl p-6 text-center mt-8 no-print">
+                <p class="text-xs sm:text-sm font-bold text-[#111827] mb-3">
+                    सर्व २५ प्रश्न तपासून झाल्यावर खालील बटनावर क्लिक करून तुमचा निकाल पहा.
+                </p>
+                <button type="submit"
+                    class="w-full sm:w-auto px-10 py-3.5 rounded-xl bg-gradient-to-r from-[#4a044e] to-[#9d174d] hover:from-[#701a75] hover:to-[#be185d] text-white font-extrabold text-base sm:text-lg shadow-lg hover:shadow-xl transform active:scale-[0.99] transition">
+                    Submit Test & Check Result 🚀
+                </button>
+            </div>
+        </form>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="max-w-4xl mx-auto px-4 mt-10 text-center text-xs font-bold text-[#1f2937]">
+        MUDHOJI HIGH SCHOOL PHALTAN • Standard - Seven • English F.L.T. 02 (2017 Scholarship Paper)
+    </footer>
+
+    <script>
+        // Four main topic categories for Weak Topic Analysis
+        const TOPIC_META = {
+            reading_comp: {
+                label: "Reading Comprehension",
+                marathi: "उतारा आकलन व निरीक्षण",
+                tip: "उतारे, जाहिराती आणि वेब आकृती (Web Diagrams) काळजीपूर्वक वाचून प्रत्येक माहिती अचूक तपासा."
+            },
+            vocab_meanings: {
+                label: "Vocabulary & Word Meanings",
+                marathi: "शब्दसंपत्ती, अर्थ व कोडी",
+                tip: "नवीन शब्दांचे अर्थ, समान/गटात न बसणारे शब्द, कोडी (Riddles) आणि शब्दकोड्यांचा सराव करा."
+            },
+            grammar_tenses: {
+                label: "Grammar & Tenses",
+                marathi: "व्याकरण, काळ व शब्दजाती",
+                tip: "काळ (Simple Past, Voice), Adjectives (विशेषणे), Prepositions (शब्दयोगी अव्यये), Conjunctions आणि Modals यांचा सराव करा."
+            },
+            situational_english: {
+                label: "Situational & Functional English",
+                marathi: "संवाद, परिस्थितीजन्य वापर व तुलना",
+                tip: "दिलेल्या परिस्थितीनुसार योग्य प्रतिसाद (situations), संवादातील वाक्ये आणि तुलनात्मक विधाने (Degrees/Comparison) लक्षपूर्वक वाचा."
+            }
+        };
+
+        // Passage 1 for Q.1 to Q.3 (Ayurvedic Medicine)
+        const AYURVEDA_PASSAGE_HTML = `
+            <div class="bg-[#fdf2f8] border-l-4 border-[#4a044e] rounded-xl p-3.5 sm:p-4 mb-3.5 text-[#111827]">
+                <p class="text-[11px] font-extrabold uppercase tracking-wider text-[#4a044e] mb-1">
+                    📖 Read the passage and choose the correct option (Q. 1 to 3):
+                </p>
+                <p class="text-sm sm:text-base font-medium leading-relaxed text-[#1f2937]">
+                    "Medicine is the science and practice of diagnosis, treatment and prevention of disease. The word medicine is derived from Latin medicus, meaning 'a physician'. Ayurvedic medicine is one of the world's holistic healing. Ayurved has historical roots in Indian sub-continent. Plant based treatment is Ayurveda may be derived from roots, fruits, barks or seeds. The primary focus of Ayurvedic medicine is to promote good health rather than fight diseases. Treatment may include breathing exercises, diet changes, lifestyle changes, meditation and yoga."
+                </p>
+            </div>
+        `;
+
+        // Passage 2 for Q.4 and Q.5 (Earthquakes)
+        const EARTHQUAKE_PASSAGE_HTML = `
+            <div class="bg-[#fdf2f8] border-l-4 border-[#4a044e] rounded-xl p-3.5 sm:p-4 mb-3.5 text-[#111827]">
+                <p class="text-[11px] font-extrabold uppercase tracking-wider text-[#4a044e] mb-1">
+                    📖 Read the passage and choose the correct alternatives (Q. 4 and 5):
+                </p>
+                <p class="text-sm sm:text-base font-medium leading-relaxed text-[#1f2937]">
+                    "This is the special radio-programme about earthquakes, and what people should do in case an earthquake occurs. Of all the natural calamities earthquakes are the worst. They strike without warning, last for only a few seconds and cause heavy damage. But remember: Do not panic during an earthquake. If you can reach open ground within seconds, do so. If you are in a building, turn away from glass windows. Take cover under a desk or table. Put both hands on the back of your neck and tuck your head down. If you are outside a building, stay out. When the earthquake is over, you can leave your shelter."
+                </p>
+            </div>
+        `;
+
+        // Advertisement for Q.25 (Aniket Tours and Travels)
+        const TOUR_AD_HTML = `
+            <div class="bg-[#fdf2f8] border-2 border-pink-400 rounded-xl p-3.5 sm:p-4 mb-3.5 text-[#111827]">
+                <div class="flex flex-col sm:flex-row items-center justify-between gap-3">
+                    <div class="space-y-1 text-xs sm:text-sm text-[#1f2937] flex-1">
+                        <p class="text-base sm:text-lg font-extrabold text-[#4a044e]">Aniket Tours and Travels</p>
+                        <p>Spend your summer vacation with fun and site seeing.</p>
+                        <p class="font-bold text-[#111827]">Book for two adults and get booking for two kids free. Offer closes on 10th May.</p>
+                        <p><strong>Mode of Transport of your choice:</strong> Aeroplane, Railway, Bus Service, Boat Service.</p>
+                        <p><strong>Choose tour plans:</strong> Goa, Mumbai, Delhi, Coastal Karnataka, Gujrat, Hyderabad, Madhya Pradesh, Kullu-Manali.</p>
+                        <p class="text-xs font-semibold text-[#4a044e]">e-mail: aniket.tour@gmail.com</p>
+                    </div>
+                    <div class="shrink-0">
+                        <svg viewBox="0 0 130 130" class="w-28 h-28 sm:w-32 sm:h-32" role="img" aria-label="Hurry! Last ten days left star burst badge">
+                            <polygon points="65,3 76,20 97,11 98,32 120,34 111,54 127,67 110,79 118,99 97,100 94,121 74,111 65,127 56,111 36,121 33,100 12,99 20,79 3,67 19,54 10,34 32,32 33,11 54,20"
+                                fill="#fdf2f8" stroke="#111827" stroke-width="2.5"/>
+                            <text x="65" y="50" text-anchor="middle" font-size="14" font-weight="800" fill="#4a044e">Hurry !</text>
+                            <text x="65" y="68" text-anchor="middle" font-size="13" font-weight="800" fill="#111827">Last ten</text>
+                            <text x="65" y="85" text-anchor="middle" font-size="13" font-weight="800" fill="#111827">days left</text>
+                        </svg>
+                    </div>
+                </div>
+            </div>
+        `;
+
+        // Inline SVG for Q.2 (Ayurvedic treatment web diagram)
+        const SVG_Q2_AYURVEDA = `
+            <div class="my-3 flex justify-center">
+                <svg viewBox="0 0 420 175" class="w-full max-w-md rounded-xl border border-pink-400 bg-[#fdf2f8] p-2" role="img" aria-label="Ayurvedic treatment web diagram">
+                    <line x1="145" y1="72" x2="105" y2="42" stroke="#111827" stroke-width="2"/>
+                    <line x1="275" y1="72" x2="315" y2="42" stroke="#111827" stroke-width="2"/>
+                    <line x1="145" y1="104" x2="105" y2="132" stroke="#111827" stroke-width="2"/>
+                    <line x1="275" y1="104" x2="315" y2="132" stroke="#111827" stroke-width="2"/>
+
+                    <rect x="145" y="64" width="130" height="48" rx="4" fill="#fce7f3" stroke="#111827" stroke-width="2"/>
+                    <text x="210" y="84" text-anchor="middle" font-size="12" font-weight="800" fill="#111827">Ayurvedic treatment</text>
+                    <text x="210" y="101" text-anchor="middle" font-size="12" font-weight="800" fill="#111827">may include</text>
+
+                    <rect x="12" y="10" width="96" height="42" rx="4" fill="#ffffff" stroke="#111827" stroke-width="1.8"/>
+                    <text x="60" y="28" text-anchor="middle" font-size="11" font-weight="700" fill="#111827">breathing</text>
+                    <text x="60" y="42" text-anchor="middle" font-size="11" font-weight="700" fill="#111827">exercises</text>
+
+                    <rect x="312" y="10" width="96" height="42" rx="4" fill="#fbcfe8" stroke="#4a044e" stroke-width="2"/>
+                    <text x="360" y="36" text-anchor="middle" font-size="15" font-weight="800" fill="#4a044e">?</text>
+
+                    <rect x="12" y="122" width="96" height="42" rx="4" fill="#fbcfe8" stroke="#4a044e" stroke-width="2"/>
+                    <text x="60" y="148" text-anchor="middle" font-size="15" font-weight="800" fill="#4a044e">?</text>
+
+                    <rect x="312" y="122" width="96" height="42" rx="4" fill="#ffffff" stroke="#111827" stroke-width="1.8"/>
+                    <text x="360" y="140" text-anchor="middle" font-size="11" font-weight="700" fill="#111827">meditation</text>
+                    <text x="360" y="154" text-anchor="middle" font-size="11" font-weight="700" fill="#111827">and yoga</text>
+                </svg>
+            </div>
+        `;
+
+        // Inline SVG for Q.4 (Earthquake building safety web diagram)
+        const SVG_Q4_EARTHQUAKE = `
+            <div class="my-3 flex justify-center">
+                <svg viewBox="0 0 430 185" class="w-full max-w-md rounded-xl border border-pink-400 bg-[#fdf2f8] p-2" role="img" aria-label="Earthquake safety in building web diagram">
+                    <line x1="125" y1="92" x2="152" y2="36" stroke="#111827" stroke-width="2"/>
+                    <line x1="125" y1="92" x2="152" y2="92" stroke="#111827" stroke-width="2"/>
+                    <line x1="125" y1="92" x2="152" y2="148" stroke="#111827" stroke-width="2"/>
+
+                    <rect x="10" y="62" width="115" height="60" rx="6" fill="#fbcfe8" stroke="#111827" stroke-width="2"/>
+                    <text x="67" y="80" text-anchor="middle" font-size="10.5" font-weight="800" fill="#111827">If earthquake occurs</text>
+                    <text x="67" y="94" text-anchor="middle" font-size="10.5" font-weight="800" fill="#111827">and you are in</text>
+                    <text x="67" y="108" text-anchor="middle" font-size="10.5" font-weight="800" fill="#111827">building, what</text>
+                    <text x="67" y="120" text-anchor="middle" font-size="10.5" font-weight="800" fill="#111827">should you do?</text>
+
+                    <rect x="152" y="10" width="128" height="46" rx="5" fill="#ffffff" stroke="#111827" stroke-width="1.8"/>
+                    <text x="216" y="25" text-anchor="middle" font-size="10" font-weight="700" fill="#111827">Put both hands on</text>
+                    <text x="216" y="38" text-anchor="middle" font-size="10" font-weight="700" fill="#111827">the back of your</text>
+                    <text x="216" y="50" text-anchor="middle" font-size="10" font-weight="700" fill="#111827">neck.</text>
+
+                    <rect x="152" y="68" width="128" height="46" rx="5" fill="#ffffff" stroke="#111827" stroke-width="1.8"/>
+                    <text x="216" y="87" text-anchor="middle" font-size="10" font-weight="700" fill="#111827">Turn away from</text>
+                    <text x="216" y="101" text-anchor="middle" font-size="10" font-weight="700" fill="#111827">glass windows.</text>
+
+                    <rect x="152" y="126" width="128" height="44" rx="5" fill="#ffffff" stroke="#111827" stroke-width="1.8"/>
+                    <text x="216" y="145" text-anchor="middle" font-size="10" font-weight="700" fill="#111827">Tuck your head</text>
+                    <text x="216" y="159" text-anchor="middle" font-size="10" font-weight="700" fill="#111827">down.</text>
+
+                    <line x1="280" y1="92" x2="318" y2="92" stroke="#111827" stroke-width="2"/>
+                    <rect x="318" y="66" width="100" height="52" rx="6" fill="#fbcfe8" stroke="#4a044e" stroke-width="2"/>
+                    <text x="368" y="98" text-anchor="middle" font-size="18" font-weight="800" fill="#4a044e">?</text>
+                </svg>
+            </div>
+        `;
+
+        // Inline SVG for Q.13 (6x6 letter grid for spices: GARLIC, CHILLY, MINT, GINGER)
+        const SVG_Q13_GRID = `
+            <div class="my-3 flex justify-center">
+                <svg viewBox="0 0 240 240" class="w-full max-w-[250px] rounded-xl border border-pink-400 bg-[#fdf2f8] p-2" role="img" aria-label="Letter grid containing spice names">
+                    <!-- Row 1: O P E S S P -->
+                    <!-- Row 2: F I A A L E -->
+                    <!-- Row 3: A R L L M P -->
+                    <!-- Row 4: N Y H T N P -->
+                    <!-- Row 5: Z G S S O E -->
+                    <!-- Row 6: G I N G E R -->
+                    <g stroke="#111827" stroke-width="1.6">
+                        <rect x="12" y="12" width="36" height="36" fill="#ffffff"/>
+                        <rect x="48" y="12" width="36" height="36" fill="#ffffff"/>
+                        <rect x="84" y="12" width="36" height="36" fill="#ffffff"/>
+                        <rect x="120" y="12" width="36" height="36" fill="#ffffff"/>
+                        <rect x="156" y="12" width="36" height="36" fill="#ffffff"/>
+                        <rect x="192" y="12" width="36" height="36" fill="#ffffff"/>
+
+                        <rect x="12" y="48" width="36" height="36" fill="#ffffff"/>
+                        <rect x="48" y="48" width="36" height="36" fill="#ffffff"/>
+                        <rect x="84" y="48" width="36" height="36" fill="#ffffff"/>
+                        <rect x="120" y="48" width="36" height="36" fill="#ffffff"/>
+                        <rect x="156" y="48" width="36" height="36" fill="#ffffff"/>
+                        <rect x="192" y="48" width="36" height="36" fill="#ffffff"/>
+
+                        <rect x="12" y="84" width="36" height="36" fill="#ffffff"/>
+                        <rect x="48" y="84" width="36" height="36" fill="#ffffff"/>
+                        <rect x="84" y="84" width="36" height="36" fill="#ffffff"/>
+                        <rect x="120" y="84" width="36" height="36" fill="#ffffff"/>
+                        <rect x="156" y="84" width="36" height="36" fill="#ffffff"/>
+                        <rect x="192" y="84" width="36" height="36" fill="#ffffff"/>
+
+                        <rect x="12" y="120" width="36" height="36" fill="#ffffff"/>
+                        <rect x="48" y="120" width="36" height="36" fill="#ffffff"/>
+                        <rect x="84" y="120" width="36" height="36" fill="#ffffff"/>
+                        <rect x="120" y="120" width="36" height="36" fill="#ffffff"/>
+                        <rect x="156" y="120" width="36" height="36" fill="#ffffff"/>
+                        <rect x="192" y="120" width="36" height="36" fill="#ffffff"/>
+
+                        <rect x="12" y="156" width="36" height="36" fill="#ffffff"/>
+                        <rect x="48" y="156" width="36" height="36" fill="#ffffff"/>
+                        <rect x="84" y="156" width="36" height="36" fill="#ffffff"/>
+                        <rect x="120" y="156" width="36" height="36" fill="#ffffff"/>
+                        <rect x="156" y="156" width="36" height="36" fill="#ffffff"/>
+                        <rect x="192" y="156" width="36" height="36" fill="#ffffff"/>
+
+                        <rect x="12" y="192" width="36" height="36" fill="#fbcfe8"/>
+                        <rect x="48" y="192" width="36" height="36" fill="#fbcfe8"/>
+                        <rect x="84" y="192" width="36" height="36" fill="#fbcfe8"/>
+                        <rect x="120" y="192" width="36" height="36" fill="#fbcfe8"/>
+                        <rect x="156" y="192" width="36" height="36" fill="#fbcfe8"/>
+                        <rect x="192" y="192" width="36" height="36" fill="#fbcfe8"/>
+                    </g>
+                    <g text-anchor="middle" font-size="16" font-weight="800" fill="#111827">
+                        <text x="30" y="36">O</text><text x="66" y="36">P</text><text x="102" y="36">E</text><text x="138" y="36">S</text><text x="174" y="36">S</text><text x="210" y="36">P</text>
+                        <text x="30" y="72">F</text><text x="66" y="72">I</text><text x="102" y="72">A</text><text x="138" y="72">A</text><text x="174" y="72">L</text><text x="210" y="72">E</text>
+                        <text x="30" y="108">A</text><text x="66" y="108">R</text><text x="102" y="108">L</text><text x="138" y="108">L</text><text x="174" y="108">M</text><text x="210" y="108">P</text>
+                        <text x="30" y="144">N</text><text x="66" y="144">Y</text><text x="102" y="144">H</text><text x="138" y="144">T</text><text x="174" y="144">N</text><text x="210" y="144">P</text>
+                        <text x="30" y="180">Z</text><text x="66" y="180">G</text><text x="102" y="180">S</text><text x="138" y="180">S</text><text x="174" y="180">O</text><text x="210" y="180">E</text>
+                        <text x="30" y="216" fill="#4a044e">G</text><text x="66" y="216" fill="#4a044e">I</text><text x="102" y="216" fill="#4a044e">N</text><text x="138" y="216" fill="#4a044e">G</text><text x="174" y="216" fill="#4a044e">E</text><text x="210" y="216" fill="#4a044e">R</text>
+                    </g>
+                </svg>
+            </div>
+        `;
+
+        // Inline SVG for Q.21 (Bar graph of sticks A, B, C where C > B > A)
+        const SVG_Q21_BARS = `
+            <div class="my-3 flex justify-center">
+                <svg viewBox="0 0 260 190" class="w-full max-w-xs rounded-xl border border-pink-400 bg-[#fdf2f8] p-2" role="img" aria-label="Bar chart showing lengths of sticks A, B, and C">
+                    <defs>
+                        <pattern id="diagHatch" width="8" height="8" patternTransform="rotate(35 0 0)" patternUnits="userSpaceOnUse">
+                            <line x1="0" y1="0" x2="0" y2="8" stroke="#4a044e" stroke-width="2"/>
+                        </pattern>
+                    </defs>
+                    <!-- Baseline -->
+                    <line x1="20" y1="160" x2="240" y2="160" stroke="#111827" stroke-width="2.2"/>
+                    <!-- Stick A (shortest) -->
+                    <rect x="45" y="75" width="34" height="85" fill="#fce7f3" stroke="#111827" stroke-width="2"/>
+                    <rect x="45" y="75" width="34" height="85" fill="url(#diagHatch)"/>
+                    <text x="62" y="178" text-anchor="middle" font-size="14" font-weight="800" fill="#111827">A</text>
+                    <!-- Stick B (medium) -->
+                    <rect x="113" y="42" width="34" height="118" fill="#fce7f3" stroke="#111827" stroke-width="2"/>
+                    <rect x="113" y="42" width="34" height="118" fill="url(#diagHatch)"/>
+                    <text x="130" y="178" text-anchor="middle" font-size="14" font-weight="800" fill="#111827">B</text>
+                    <!-- Stick C (tallest / largest) -->
+                    <rect x="181" y="12" width="34" height="148" fill="#fce7f3" stroke="#111827" stroke-width="2"/>
+                    <rect x="181" y="12" width="34" height="148" fill="url(#diagHatch)"/>
+                    <text x="198" y="178" text-anchor="middle" font-size="14" font-weight="800" fill="#111827">C</text>
+                </svg>
+            </div>
+        `;
+
+        // All 25 Questions from 2017 PDF (Section I: Third Language, Pages 2-12)
+        const QUESTIONS = [
+            {
+                id: 1,
+                topic: "reading_comp",
+                multiSelect: false,
+                extraHtml: AYURVEDA_PASSAGE_HTML,
+                question: "Choose the correct alternative of the following:<br>The primary focus of Ayurvedic medicine is to promote",
+                options: [
+                    "diet changes, lifestyle changes",
+                    "good health rather than fight diseases",
+                    "diagnosis, treatment and prevention of disease",
+                    "meditation and yoga"
+                ],
+                answers: [1],
+                explanation: "<strong>बरोबर उत्तर: (2) good health rather than fight diseases</strong><br>उताऱ्यात स्पष्ट दिले आहे: <em>'The primary focus of Ayurvedic medicine is to promote good health rather than fight diseases.'</em>"
+            },
+            {
+                id: 2,
+                topic: "reading_comp",
+                multiSelect: true,
+                extraHtml: AYURVEDA_PASSAGE_HTML + SVG_Q2_AYURVEDA,
+                question: "Choose <strong>two correct alternatives</strong> to form the web diagram:",
+                options: [
+                    "diet changes",
+                    "historical roots",
+                    "lifestyle changes",
+                    "practice"
+                ],
+                answers: [0, 2],
+                explanation: "<strong>बरोबर उत्तरे: (1) diet changes आणि (3) lifestyle changes</strong><br>उताऱ्यानुसार <em>'Treatment may include breathing exercises, diet changes, lifestyle changes, meditation and yoga.'</em> म्हणून वेब आकृतीतील रिकाम्या चौकटींसाठी <strong>diet changes</strong> व <strong>lifestyle changes</strong> हे दोन पर्याय अचूक आहेत."
+            },
+            {
+                id: 3,
+                topic: "vocab_meanings",
+                multiSelect: false,
+                question: "Choose one correct alternative:<br>If the medicine is the science and practice of diagnosis, then ____________ is the science of earth surface and physical features.",
+                options: [
+                    "geometry",
+                    "geography",
+                    "physics",
+                    "global"
+                ],
+                answers: [1],
+                explanation: "<strong>बरोबर उत्तर: (2) geography</strong><br>पृथ्वीचा पृष्ठभाग व नैसर्गिक रचनांचा अभ्यास करणाऱ्या शास्त्राला <strong>geography</strong> (भूगोल) म्हणतात."
+            },
+            {
+                id: 4,
+                topic: "reading_comp",
+                multiSelect: false,
+                extraHtml: EARTHQUAKE_PASSAGE_HTML + SVG_Q4_EARTHQUAKE,
+                question: "Complete the following web by choosing the correct option:<br>If earthquake occurs and you are in building, what should you do?",
+                options: [
+                    "climb on the bed",
+                    "pull on a blanket and sleep",
+                    "take cover under a desk or table",
+                    "none of the above"
+                ],
+                answers: [2],
+                explanation: "<strong>बरोबर उत्तर: (3) take cover under a desk or table</strong><br>उताऱ्यात दिले आहे: <em>'If you are in a building, turn away from glass windows. Take cover under a desk or table.'</em>"
+            },
+            {
+                id: 5,
+                topic: "vocab_meanings",
+                multiSelect: false,
+                extraHtml: EARTHQUAKE_PASSAGE_HTML,
+                question: "Find the odd man out:",
+                options: [
+                    "Flood",
+                    "Earthquake",
+                    "Drought",
+                    "Bomb explosion"
+                ],
+                answers: [3],
+                explanation: "<strong>बरोबर उत्तर: (4) Bomb explosion</strong><br><em>Flood</em> (पूर), <em>Earthquake</em> (भूकंप) आणि <em>Drought</em> (दुष्काळ) या नैसर्गिक आपत्ती आहेत, तर <strong>Bomb explosion</strong> (बॉम्बस्फोट) ही मानवनिर्मित घटना आहे."
+            },
+            {
+                id: 6,
+                topic: "vocab_meanings",
+                multiSelect: false,
+                question: "Find out meaningful word related to internet from jumbled words:<br><strong>kipewidia</strong>",
+                options: [
+                    "Encyclopedia",
+                    "Web-site",
+                    "Knowledge",
+                    "Wikipedia"
+                ],
+                answers: [3],
+                explanation: "<strong>बरोबर उत्तर: (4) Wikipedia</strong><br><em>kipewidia</em> या विस्कळीत अक्षरांची योग्य रचना केल्यास इंटरनेटशी संबंधित <strong>Wikipedia</strong> हा शब्द तयार होतो."
+            },
+            {
+                id: 7,
+                topic: "vocab_meanings",
+                multiSelect: false,
+                question: "Read the sentences. Find out the word which gives correct meaning of sentence:<br>Gopal wanted to choose the royal physician for Maharaja. He called the candidates who could relieve him from ____________",
+                options: [
+                    "pens",
+                    "pains",
+                    "panes",
+                    "pence"
+                ],
+                answers: [1],
+                explanation: "<strong>बरोबर उत्तर: (2) pains</strong><br>राजवैद्य (physician) आजार किंवा शारीरिक वेदनांपासून (<strong>pains</strong>) आराम देऊ शकतो. <em>pens, panes, pence</em> यांचा संदर्भ येथे जुळत नाही."
+            },
+            {
+                id: 8,
+                topic: "vocab_meanings",
+                multiSelect: false,
+                question: "Choose the correct alternative from the following options which means:<br>Mansukh could not walk fast but he found a long, thick rope out of his luggage. The ill feeling vanished <strong>in a flash</strong>.",
+                options: [
+                    "in some seconds",
+                    "at once",
+                    "after sometime",
+                    "with lightening"
+                ],
+                answers: [1],
+                explanation: "<strong>बरोबर उत्तर: (2) at once</strong><br><em>'in a flash'</em> या वाक्प्रचाराचा अर्थ 'क्षणात / लगेच' असा होतो, ज्यासाठी <strong>at once</strong> हा योग्य पर्याय आहे."
+            },
+            {
+                id: 9,
+                topic: "vocab_meanings",
+                multiSelect: false,
+                question: "Four pairs are given. Which pair is <strong>not</strong> pair of opposite words?",
+                options: [
+                    "incomplete × complete",
+                    "poor × rich",
+                    "hard × easy",
+                    "praise × admire"
+                ],
+                answers: [3],
+                explanation: "<strong>बरोबर उत्तर: (4) praise × admire</strong><br>पहिल्या तीन जोड्या विरुद्धार्थी शब्दांच्या आहेत. <em>praise</em> (प्रशंसा करणे) आणि <em>admire</em> (कौतुक करणे) हे समानार्थी शब्द आहेत, विरुद्धार्थी नाहीत."
+            },
+            {
+                id: 10,
+                topic: "situational_english",
+                multiSelect: false,
+                question: "Choose the correct option which <strong>doesn't match</strong> the situation:<br>Raman got first prize in competition. His mother showed happiness. She said,",
+                options: [
+                    "\"What a pleasant surprise!\"",
+                    "\"What a clever boy you are!\"",
+                    "\"How hardworking you are!\"",
+                    "\"Don't run away.\""
+                ],
+                answers: [3],
+                explanation: "<strong>बरोबर उत्तर: (4) \"Don't run away.\"</strong><br>स्पर्धेत पहिला क्रमांक मिळाल्यावर आनंदी आई कौतुकाचे शब्द बोलेल; <em>\"Don't run away.\"</em> (पळून जाऊ नकोस) हे वाक्य या प्रसंगाला जुळत नाही."
+            },
+            {
+                id: 11,
+                topic: "vocab_meanings",
+                multiSelect: true,
+                question: "Read the sentence and choose <strong>two correct options</strong> by guessing the meaning of underlined word:<br>The teacher said, \"Look at every <u>plant</u>. Choose that part which has medicinal value.\"",
+                options: [
+                    "place where industrial process takes place",
+                    "to put in the ground to grow, useful to us in many ways",
+                    "a place where power is produced",
+                    "a living thing that grows on the earth and usually has stem, leaves, roots"
+                ],
+                answers: [1, 3],
+                explanation: "<strong>बरोबर उत्तरे: (2) आणि (4)</strong><br><em>'plant'</em> (रोप/वनस्पती) या शब्दाचे संदर्भानुसार योग्य अर्थ: (2) जमिनीत लावणे/उगवणे जे अनेक प्रकारे उपयुक्त असते आणि (4) जमिनीवर वाढणारा सजीव ज्याला खोड, पाने, मुळे असतात."
+            },
+            {
+                id: 12,
+                topic: "vocab_meanings",
+                multiSelect: false,
+                question: "Read the riddle and choose the correct alternative:<br>I have three blades,<br>It rotates in clockwise direction,<br>It gives cool air and breeze when you switch on,<br>It makes you pleasant in summer.",
+                options: [
+                    "window",
+                    "fan",
+                    "helicopter",
+                    "grinder"
+                ],
+                answers: [1],
+                explanation: "<strong>बरोबर उत्तर: (2) fan</strong><br>ज्याला तीन पाती असतात, घड्याळाच्या काट्याच्या दिशेने फिरतो आणि उन्हाळ्यात थंड हवा देतो तो <strong>fan</strong> (पंखा) आहे."
+            },
+            {
+                id: 13,
+                topic: "vocab_meanings",
+                multiSelect: false,
+                extraHtml: SVG_Q13_GRID,
+                question: "Choose the correct alternative which is used to make food tasty and delicious:",
+                options: [
+                    "GARLIC",
+                    "CHILLY",
+                    "MINT",
+                    "GINGER"
+                ],
+                answers: [3],
+                explanation: "<strong>बरोबर उत्तर: (4) GINGER</strong><br>दिलेल्या चौकटीच्या सर्वात खालच्या (६व्या) ओळीत <strong>G-I-N-G-E-R</strong> (आले) हा शब्द स्पष्ट दिसतो, जो अन्न रुचकर बनवण्यासाठी वापरला जातो."
+            },
+            {
+                id: 14,
+                topic: "grammar_tenses",
+                multiSelect: false,
+                question: "Choose the correct alternative:<br>Ancient Indian ____________ the science of ship-building and navigation very well.",
+                options: [
+                    "knows",
+                    "know",
+                    "knew",
+                    "had known"
+                ],
+                answers: [2],
+                explanation: "<strong>बरोबर उत्तर: (3) knew</strong><br><em>'Ancient Indian'</em> (प्राचीन भारतीय) हा भूतकाळातील संदर्भ दर्शवतो, त्यामुळे साध्या भूतकाळाचे क्रियापद <strong>knew</strong> योग्य आहे."
+            },
+            {
+                id: 15,
+                topic: "grammar_tenses",
+                multiSelect: false,
+                question: `Choose the correct alternative from the following table:
+                    <div class="mt-2 overflow-x-auto">
+                        <table class="w-full text-left border-collapse text-xs sm:text-sm bg-[#fdf2f8] rounded-lg overflow-hidden border border-pink-400">
+                            <tr class="bg-[#fbcfe8] font-extrabold text-[#111827]">
+                                <th class="p-2 border border-pink-300">Column 'A'</th>
+                                <th class="p-2 border border-pink-300">Column 'B'</th>
+                            </tr>
+                            <tr>
+                                <td class="p-2 border border-pink-300">(1) Teacher told many stories.</td>
+                                <td class="p-2 border border-pink-300">(a) Many stories will be told by teacher.</td>
+                            </tr>
+                            <tr>
+                                <td class="p-2 border border-pink-300">(2) Teacher was telling many stories.</td>
+                                <td class="p-2 border border-pink-300">(b) Many stories were told by teacher.</td>
+                            </tr>
+                            <tr>
+                                <td class="p-2 border border-pink-300">(3) Teacher tells many stories.</td>
+                                <td class="p-2 border border-pink-300">(c) Many stories were being told by teacher.</td>
+                            </tr>
+                            <tr>
+                                <td class="p-2 border border-pink-300">(4) Teacher will tell many stories.</td>
+                                <td class="p-2 border border-pink-300">(d) Many stories are told by teacher.</td>
+                            </tr>
+                        </table>
+                    </div>`,
+                options: [
+                    "(1)-(b), (2)-(c), (3)-(d), (4)-(a)",
+                    "(1)-(c), (2)-(b), (3)-(a), (4)-(d)",
+                    "(1)-(d), (2)-(a), (3)-(b), (4)-(c)",
+                    "(1)-(a), (2)-(c), (3)-(b), (4)-(d)"
+                ],
+                answers: [0],
+                explanation: "<strong>बरोबर उत्तर: (1) (1)-(b), (2)-(c), (3)-(d), (4)-(a)</strong><br>काळानुसार अचूक जोड्या: Simple Past <em>told</em> → <em>were told (b)</em>, Past Continuous <em>was telling</em> → <em>were being told (c)</em>, Simple Present <em>tells</em> → <em>are told (d)</em>, Simple Future <em>will tell</em> → <em>will be told (a)</em>."
+            },
+            {
+                id: 16,
+                topic: "grammar_tenses",
+                multiSelect: false,
+                question: "Find out the correct alternative for the type of tense of underlined word:<br>Ninad <u>flew</u> his kite and the kite <u>rose</u> high in the sky.",
+                options: [
+                    "Simple present tense",
+                    "Present perfect tense",
+                    "Past perfect tense",
+                    "Simple past tense"
+                ],
+                answers: [3],
+                explanation: "<strong>बरोबर उत्तर: (4) Simple past tense</strong><br><em>flew</em> (fly चे भूतकाळी रूप) आणि <em>rose</em> (rise चे भूतकाळी रूप) ही दोन्ही क्रियापदे साध्या भूतकाळातील (<strong>Simple past tense</strong>) आहेत."
+            },
+            {
+                id: 17,
+                topic: "grammar_tenses",
+                multiSelect: false,
+                question: "Complete the sentence using the correct conjunction to form sentence of indirect speech:<br>Don Quixote said ____________ he was not afraid of his enemy.",
+                options: [
+                    "to",
+                    "that",
+                    "if",
+                    "why"
+                ],
+                answers: [1],
+                explanation: "<strong>बरोबर उत्तर: (2) that</strong><br>विधानाचे अप्रत्यक्ष कथन (Indirect Speech) करताना <em>said</em> नंतर <strong>that</strong> हे उभयान्वयी अव्यय (conjunction) येते."
+            },
+            {
+                id: 18,
+                topic: "grammar_tenses",
+                multiSelect: true,
+                question: "Identify the adjectives from the given words. Choose <strong>two correct alternatives</strong>:",
+                options: [
+                    "small",
+                    "buy",
+                    "hopeful",
+                    "cook"
+                ],
+                answers: [0, 2],
+                explanation: "<strong>बरोबर उत्तरे: (1) small आणि (3) hopeful</strong><br><strong>small</strong> (लहान) आणि <strong>hopeful</strong> (आशावादी) ही विशेषणे (adjectives) आहेत. <em>buy</em> व <em>cook</em> ही क्रियापदे (verbs) आहेत."
+            },
+            {
+                id: 19,
+                topic: "grammar_tenses",
+                multiSelect: false,
+                question: "Read the following conversation. Choose the correct alternative which shows permission:<br>Student → ____________ I come in ?<br>Teacher → Yes, come in.",
+                options: [
+                    "Can",
+                    "Could",
+                    "Will",
+                    "May"
+                ],
+                answers: [3],
+                explanation: "<strong>बरोबर उत्तर: (4) May</strong><br>वर्गात येण्याची औपचारिक/सभ्य परवानगी (permission) मागण्यासाठी <strong>May</strong> I come in? हे योग्य रूप आहे."
+            },
+            {
+                id: 20,
+                topic: "grammar_tenses",
+                multiSelect: false,
+                question: "Read the dialogue. Choose the correct alternative:<br>Meenakshi → Where is the bird ?<br>Madhukaka → There it is. It is ____________ that bush.",
+                options: [
+                    "behind",
+                    "into",
+                    "in",
+                    "above"
+                ],
+                answers: [0],
+                explanation: "<strong>बरोबर उत्तर: (1) behind</strong><br>झुडपाच्या मागे (<strong>behind</strong> that bush) या अर्थासाठी <em>behind</em> हे योग्य शब्दयोगी अव्यय (preposition) आहे."
+            },
+            {
+                id: 21,
+                topic: "situational_english",
+                multiSelect: false,
+                extraHtml: SVG_Q21_BARS,
+                question: "Choose one correct alternative:",
+                options: [
+                    "Stick 'C' is the largest stick of all.",
+                    "Stick 'B' is not as long as stick 'A'.",
+                    "Stick 'A' is longer than stick 'B'.",
+                    "The stick 'C' is no longer than stick 'A'."
+                ],
+                answers: [0],
+                explanation: "<strong>बरोबर उत्तर: (1) Stick 'C' is the largest stick of all.</strong><br>आकृतीतील स्तंभांच्या उंचीनुसार Stick 'C' सर्वात लांब/मोठी आहे. इतर तिन्ही विधाने आकृतीशी विसंगत आहेत."
+            },
+            {
+                id: 22,
+                topic: "situational_english",
+                multiSelect: false,
+                question: `Read the following note. Choose the correct alternative:
+                    <div class="mt-2 bg-[#fdf2f8] border border-pink-400 rounded-lg p-3 text-xs sm:text-sm text-[#1f2937]">
+                        Mother returned home along with grandfather. She found Prachi's note.<br>
+                        <span class="block mt-1 font-semibold text-[#111827]">
+                            Dear Mother,<br>
+                            I have gone out to buy books. My friend will stay with us. Please cook some ____________ food.
+                        </span>
+                    </div>`,
+                options: [
+                    "tasty",
+                    "salty",
+                    "boiled",
+                    "raw"
+                ],
+                answers: [0],
+                explanation: "<strong>बरोबर उत्तर: (1) tasty</strong><br>मैत्रीण घरी राहणार असल्याने प्राची आईला चविष्ट (<strong>tasty</strong>) स्वयंपाक बनवण्यास सांगत आहे."
+            },
+            {
+                id: 23,
+                topic: "situational_english",
+                multiSelect: false,
+                question: `Read the conversation between Sanjay and the stranger at the bus-stop. Choose one correct alternative:
+                    <div class="mt-2 bg-[#fdf2f8] border border-pink-400 rounded-lg p-3 text-xs sm:text-sm text-[#1f2937] space-y-1">
+                        <p><strong>Sanjay:</strong> Excuse me, which bus does go to railway station ?</p>
+                        <p><strong>Stranger:</strong> Bus No. 143 goes to railway station.</p>
+                        <p><strong>Sanjay:</strong> Thanks.</p>
+                        <p><strong>Stranger:</strong> ____________ please.</p>
+                        <p><strong>Sanjay:</strong> Yes, Sir.</p>
+                    </div>`,
+                options: [
+                    "Hold on",
+                    "Wait for your turn",
+                    "Show your ID",
+                    "Line up"
+                ],
+                answers: [1],
+                explanation: "<strong>बरोबर उत्तर: (2) Wait for your turn</strong><br>बस थांब्यावर पुढील संवादात संजयच्या <em>'Yes, Sir.'</em> प्रतिसादावरून अनोळखी व्यक्ती <strong>Wait for your turn</strong> (तुमच्या पाळीची वाट पहा) असे सुचवत असल्याचे स्पष्ट होते."
+            },
+            {
+                id: 24,
+                topic: "situational_english",
+                multiSelect: false,
+                question: "Choose one correct alternative:<br>Silence<br>Use cycle, gain health, save wealth, free from ____________",
+                options: [
+                    "meditation",
+                    "conversation",
+                    "relation",
+                    "pollution"
+                ],
+                answers: [3],
+                explanation: "<strong>बरोबर उत्तर: (4) pollution</strong><br>सायकल वापरल्याने आरोग्य सुधारते, पैसा वाचतो आणि प्रदूषणापासून (<strong>pollution</strong>) मुक्ती मिळते."
+            },
+            {
+                id: 25,
+                topic: "reading_comp",
+                multiSelect: false,
+                extraHtml: TOUR_AD_HTML,
+                question: "Your friend Joseph wants to visit Coastal Karnataka. His father is busy. So they want to choose mode of transport which will make their trip of short duration.<br>Choose one correct option which make their trip of short duration:",
+                options: [
+                    "Bus Service",
+                    "Railway",
+                    "Boat",
+                    "Aeroplane"
+                ],
+                answers: [3],
+                explanation: "<strong>बरोबर उत्तर: (4) Aeroplane</strong><br>कमी वेळेत (short duration) प्रवास पूर्ण करण्यासाठी जाहिरातीतील पर्यायांपैकी <strong>Aeroplane</strong> (विमान) हे सर्वात वेगवान साधन आहे."
+            }
+        ];
+
+        // Render all 25 questions inside the form
+        function renderQuestions() {
+            const wrapper = document.getElementById("questionsWrapper");
+            wrapper.innerHTML = "";
+
+            QUESTIONS.forEach((q, idx) => {
+                const card = document.createElement("article");
+                card.id = `q-card-${q.id}`;
+                card.className = "pink-card rounded-2xl p-4 sm:p-6 transition";
+
+                const topicInfo = TOPIC_META[q.topic];
+                const inputType = q.multiSelect ? "checkbox" : "radio";
+                const multiBadge = q.multiSelect
+                    ? `<span class="inline-flex items-center px-2.5 py-0.5 rounded-full text-[11px] font-extrabold bg-[#4a044e] text-white">Select 2 Options</span>`
+                    : "";
+
+                let optionsHtml = `<div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5 sm:gap-3 mt-4">`;
+
+                q.options.forEach((opt, optIdx) => {
+                    const inputId = `q${q.id}_opt${optIdx}`;
+                    optionsHtml += `
+                        <label for="${inputId}" id="label-q${q.id}-opt${optIdx}"
+                            class="option-label flex items-center gap-3 p-3 rounded-xl border cursor-pointer select-none">
+                            <input type="${inputType}" id="${inputId}" name="q${q.id}" value="${optIdx}"
+                                onchange="onOptionChange(${q.id})"
+                                class="w-4 h-4 accent-[#4a044e] shrink-0">
+                            <span class="text-sm sm:text-base text-[#111827]">
+                                <strong class="text-[#4a044e] mr-1">(${optIdx + 1})</strong> ${opt}
+                            </span>
+                        </label>
+                    `;
+                });
+                optionsHtml += `</div>`;
+
+                card.innerHTML = `
+                    <div class="flex flex-wrap items-center justify-between gap-2 mb-2">
+                        <div class="flex items-center gap-2">
+                            <span class="inline-flex items-center px-3 py-1 rounded-full text-xs font-extrabold bg-[#fbcfe8] text-[#4a044e] border border-pink-400">
+                                Question ${q.id} of 25 • 2 Marks
+                            </span>
+                            ${multiBadge}
+                        </div>
+                        <span class="text-[11px] font-bold text-[#1f2937] bg-[#fdf2f8] px-2.5 py-0.5 rounded-full border border-pink-300">
+                            ${topicInfo.label}
+                        </span>
+                    </div>
+                    ${q.extraHtml || ""}
+                    <div class="text-base sm:text-lg font-bold text-[#111827] leading-snug mt-1">
+                        ${idx + 1}. ${q.question}
+                    </div>
+                    ${optionsHtml}
+                    <div id="feedback-q${q.id}" class="hidden mt-4 p-3.5 rounded-xl text-xs sm:text-sm leading-relaxed"></div>
+                `;
+
+                wrapper.appendChild(card);
+            });
+        }
+
+        // Highlight selected option(s) & update solved counter
+        function onOptionChange(qId) {
+            const q = QUESTIONS.find(item => item.id === qId);
+            const selectedValues = Array.from(
+                document.querySelectorAll(`input[name="q${qId}"]:checked`)
+            ).map(el => parseInt(el.value, 10));
+
+            // If multiSelect, prevent selecting more than 2 options
+            if (q.multiSelect && selectedValues.length > 2) {
+                const lastChecked = document.activeElement;
+                if (lastChecked && lastChecked.name === `q${qId}`) {
+                    lastChecked.checked = false;
+                }
+            }
+
+            const activeValues = Array.from(
+                document.querySelectorAll(`input[name="q${qId}"]:checked`)
+            ).map(el => parseInt(el.value, 10));
+
+            q.options.forEach((_, idx) => {
+                const lbl = document.getElementById(`label-q${qId}-opt${idx}`);
+                if (lbl) {
+                    if (activeValues.includes(idx)) {
+                        lbl.classList.add("option-selected");
+                    } else {
+                        lbl.classList.remove("option-selected");
+                    }
+                }
+            });
+
+            updateSolvedCounter();
+        }
+
+        function isQuestionAttempted(q) {
+            const count = document.querySelectorAll(`input[name="q${q.id}"]:checked`).length;
+            return q.multiSelect ? count === 2 : count === 1;
+        }
+
+        function updateSolvedCounter() {
+            let count = 0;
+            QUESTIONS.forEach(q => {
+                if (isQuestionAttempted(q)) {
+                    count++;
+                }
+            });
+            document.getElementById("solvedCounter").textContent = `Solved: ${count} / 25`;
+        }
+
+        // Custom message display (avoids alert())
+        function showMessage(title, body) {
+            document.getElementById("msgTitle").textContent = title;
+            document.getElementById("msgBody").textContent = body;
+            const box = document.getElementById("messageBox");
+            box.classList.remove("hidden");
+            box.scrollIntoView({ behavior: "smooth", block: "center" });
+        }
+
+        function hideMessage() {
+            document.getElementById("messageBox").classList.add("hidden");
+        }
+
+        // Compare two arrays for exact match (for multi-select questions)
+        function arraysEqual(a, b) {
+            if (a.length !== b.length) return false;
+            const sortedA = [...a].sort((x, y) => x - y);
+            const sortedB = [...b].sort((x, y) => x - y);
+            return sortedA.every((val, i) => val === sortedB[i]);
+        }
+
+        // Evaluate answers, generate Marathi + English explanations & compute Weak Topic Analysis
+        function evaluateQuiz() {
+            try {
+                hideMessage();
+                const nameInput = document.getElementById("studentName").value.trim();
+                const divInput = document.getElementById("studentDivision").value.trim();
+
+                if (!nameInput || !divInput) {
+                    showMessage(
+                        "नाव व तुकडी भरा (Name & Division Required)",
+                        "कृपया टेस्ट सबमिट करण्यापूर्वी विद्यार्थ्याचे नाव (Student's Name) आणि तुकडी (Division) लिहा."
+                    );
+                    return;
+                }
+
+                let incomplete = [];
+                QUESTIONS.forEach(q => {
+                    if (!isQuestionAttempted(q)) {
+                        incomplete.push(q.id);
+                    }
+                });
+
+                if (incomplete.length > 0) {
+                    showMessage(
+                        "सर्व प्रश्न पूर्ण करा (Incomplete Test)",
+                        `कृपया सर्व २५ प्रश्न पूर्ण करा (अपूर्ण प्रश्न क्र.: ${incomplete.join(", ")}). टीप: Q.2, Q.11 व Q.18 मध्ये प्रत्येकी २ पर्याय निवडा.`
+                    );
+                    const targetCard = document.getElementById(`q-card-${incomplete[0]}`);
+                    if (targetCard) {
+                        targetCard.scrollIntoView({ behavior: "smooth", block: "center" });
+                    }
+                    return;
+                }
+
+                let correctCount = 0;
+                const topicStats = {};
+                Object.keys(TOPIC_META).forEach(key => {
+                    topicStats[key] = { total: 0, correct: 0 };
+                });
+
+                QUESTIONS.forEach(q => {
+                    const userAns = Array.from(
+                        document.querySelectorAll(`input[name="q${q.id}"]:checked`)
+                    ).map(el => parseInt(el.value, 10));
+
+                    const isCorrect = arraysEqual(userAns, q.answers);
+
+                    topicStats[q.topic].total += 1;
+                    if (isCorrect) {
+                        correctCount++;
+                        topicStats[q.topic].correct += 1;
+                    }
+
+                    // Lock inputs after submission
+                    document.querySelectorAll(`input[name="q${q.id}"]`).forEach(inp => {
+                        inp.disabled = true;
+                    });
+
+                    // Mark options visually
+                    q.options.forEach((_, idx) => {
+                        const lbl = document.getElementById(`label-q${q.id}-opt${idx}`);
+                        lbl.classList.remove("option-selected");
+                        if (q.answers.includes(idx)) {
+                            lbl.classList.add("bg-emerald-100", "border-emerald-600", "ring-1", "ring-emerald-600");
+                        } else if (userAns.includes(idx) && !isCorrect) {
+                            lbl.classList.add("bg-rose-100", "border-rose-600", "ring-1", "ring-rose-600");
+                        }
+                    });
+
+                    // Show detailed Marathi + English explanation
+                    const fb = document.getElementById(`feedback-q${q.id}`);
+                    fb.classList.remove("hidden");
+                    const card = document.getElementById(`q-card-${q.id}`);
+
+                    const chosenText = userAns
+                        .map(i => `(${i + 1}) ${q.options[i]}`)
+                        .join(", ");
+
+                    if (isCorrect) {
+                        card.dataset.status = "correct";
+                        fb.className = "mt-4 p-3.5 rounded-xl text-xs sm:text-sm leading-relaxed bg-[#fdf2f8] border-2 border-emerald-600 text-[#111827]";
+                        fb.innerHTML = `
+                            <div class="font-extrabold text-emerald-900 mb-1">✅ Correct Answer! (+2 Marks) — Your choice: ${chosenText}</div>
+                            <div class="text-[#1f2937]">${q.explanation}</div>
+                        `;
+                    } else {
+                        card.dataset.status = "wrong";
+                        fb.className = "mt-4 p-3.5 rounded-xl text-xs sm:text-sm leading-relaxed bg-[#fdf2f8] border-2 border-rose-600 text-[#111827]";
+                        fb.innerHTML = `
+                            <div class="font-extrabold text-rose-900 mb-1">❌ Incorrect Answer (0 Marks) — Your choice: ${chosenText}</div>
+                            <div class="text-[#1f2937]">${q.explanation}</div>
+                        `;
+                    }
+                });
+
+                const totalMarks = correctCount * 2;
+                const wrongCount = 25 - correctCount;
+                const percentage = Math.round((totalMarks / 50) * 100);
+
+                document.getElementById("resName").textContent = nameInput;
+                document.getElementById("resDiv").textContent = `Standard - Seven | Division: ${divInput}`;
+                document.getElementById("resScore").textContent = totalMarks;
+                document.getElementById("resPercentage").textContent = percentage;
+                document.getElementById("resCorrect").textContent = correctCount;
+                document.getElementById("resWrong").textContent = wrongCount;
+
+                const badge = document.getElementById("resGradeBadge");
+                if (percentage >= 80) {
+                    badge.textContent = "🌟 Excellent (उत्कृष्ट कामगिरी)";
+                    badge.className = "inline-block px-3.5 py-1.5 rounded-full text-xs sm:text-sm font-extrabold bg-[#fdf2f8] text-emerald-900 border-2 border-emerald-600";
+                } else if (percentage >= 60) {
+                    badge.textContent = "👍 Good (चांगला प्रयत्न — आणखी सराव हवा)";
+                    badge.className = "inline-block px-3.5 py-1.5 rounded-full text-xs sm:text-sm font-extrabold bg-[#fdf2f8] text-amber-900 border-2 border-amber-600";
+                } else {
+                    badge.textContent = "📚 Needs Extra Practice (अधिक सरावाची गरज)";
+                    badge.className = "inline-block px-3.5 py-1.5 rounded-full text-xs sm:text-sm font-extrabold bg-[#fdf2f8] text-rose-900 border-2 border-rose-600";
+                }
+
+                renderWeakTopicAnalysis(topicStats, nameInput, divInput, totalMarks, percentage, correctCount);
+
+                document.getElementById("submitCard").classList.add("hidden");
+                const dashboard = document.getElementById("resultDashboard");
+                dashboard.classList.remove("hidden");
+                dashboard.scrollIntoView({ behavior: "smooth", block: "start" });
+
+            } catch (err) {
+                showMessage("Error", "निकाल मोजताना अडचण आली: " + err.message);
+            }
+        }
+
+        // Render Weak Topic Analysis table and guidance
+        function renderWeakTopicAnalysis(topicStats, sName, sDiv, totalMarks, percent, correctCount) {
+            const tbody = document.getElementById("topicTableBody");
+            const weakContainer = document.getElementById("weakTopicsContainer");
+            tbody.innerHTML = "";
+
+            const weakTopics = [];
+
+            Object.keys(TOPIC_META).forEach(key => {
+                const meta = TOPIC_META[key];
+                const stat = topicStats[key];
+                const acc = Math.round((stat.correct / stat.total) * 100);
+                const isWeak = acc < 70;
+
+                if (isWeak) {
+                    weakTopics.push({ ...meta, acc, correct: stat.correct, total: stat.total });
+                }
+
+                const statusHtml = isWeak
+                    ? `<span class="inline-block px-2.5 py-0.5 rounded-full text-xs font-extrabold bg-[#fbcfe8] text-rose-900 border border-rose-600">Weak (सराव हवा)</span>`
+                    : `<span class="inline-block px-2.5 py-0.5 rounded-full text-xs font-extrabold bg-[#fce7f3] text-emerald-900 border border-emerald-700">Strong (चांगले)</span>`;
+
+                tbody.innerHTML += `
+                    <tr>
+                        <td class="p-3 font-bold text-[#111827]">
+                            <div>${meta.label}</div>
+                            <div class="text-xs font-normal text-[#1f2937]">${meta.marathi}</div>
+                        </td>
+                        <td class="p-3 text-center font-bold text-[#111827]">${stat.total}</td>
+                        <td class="p-3 text-center font-bold text-[#111827]">${stat.correct}</td>
+                        <td class="p-3 text-center font-extrabold ${isWeak ? "text-rose-900" : "text-emerald-900"}">${acc}%</td>
+                        <td class="p-3 text-center">${statusHtml}</td>
+                    </tr>
+                `;
+            });
+
+            if (weakTopics.length === 0) {
+                weakContainer.innerHTML = `
+                    <div class="bg-[#fdf2f8] border-2 border-emerald-700 rounded-xl p-4 text-[#111827]">
+                        <p class="font-extrabold text-sm sm:text-base text-emerald-900">🎉 अभिनंदन! सर्वच टॉपिकवर तुमची पकड चांगली आहे.</p>
+                        <p class="text-xs sm:text-sm text-[#1f2937] mt-1">कोणत्याही एका टॉपिकमध्ये तुम्ही Weak नाही आहात. अशीच सातत्यपूर्ण उजळणी सुरू ठेवा.</p>
+                    </div>
+                `;
+            } else {
+                let itemsHtml = "";
+                weakTopics.forEach(wt => {
+                    itemsHtml += `
+                        <li class="bg-[#fce7f3] border border-rose-500 rounded-xl p-3">
+                            <div class="flex flex-wrap items-center justify-between gap-1">
+                                <span class="font-extrabold text-[#111827] text-sm">${wt.label} (${wt.marathi})</span>
+                                <span class="text-xs font-extrabold bg-[#fdf2f8] text-rose-900 border border-rose-400 px-2.5 py-0.5 rounded-full">
+                                    Score: ${wt.correct}/${wt.total} (${wt.acc}%)
+                                </span>
+                            </div>
+                            <p class="text-xs text-[#1f2937] mt-1">💡 <strong>सुधारणेसाठी सल्ला:</strong> ${wt.tip}</p>
+                        </li>
+                    `;
+                });
+
+                weakContainer.innerHTML = `
+                    <div class="bg-[#fdf2f8] border-2 border-rose-600 rounded-xl p-4">
+                        <p class="font-extrabold text-rose-900 text-sm sm:text-base mb-2.5">
+                            ⚠️ तुम्ही खालील ${weakTopics.length} टॉपिकमध्ये Weak आहात — या घटकांवर अधिक भर द्या:
+                        </p>
+                        <ul class="space-y-2.5">${itemsHtml}</ul>
+                    </div>
+                `;
+            }
+
+            const weakNames = weakTopics.length > 0
+                ? weakTopics.map(w => `${w.label} (${w.acc}%)`).join(", ")
+                : "None (All topics strong)";
+
+            window.whatsappShareText =
+`🏫 *MUDHOJI HIGH SCHOOL PHALTAN*
+📘 *Standard - Seven | English F.L.T. 02*
+👤 *Student Name:* ${sName}
+🏷️ *Division:* ${sDiv}
+🏆 *Marks:* ${totalMarks} / 50 (${percent}%)
+✅ *Correct:* ${correctCount} | ❌ *Wrong:* ${25 - correctCount}
+🎯 *Weak Topics to Focus:* ${weakNames}`;
+        }
+
+        // Filter between All Questions and Wrong Only after submission
+        function filterQuestions(mode) {
+            const allBtn = document.getElementById("filterAllBtn");
+            const wrongBtn = document.getElementById("filterWrongBtn");
+
+            if (mode === "all") {
+                allBtn.className = "px-3 py-1 rounded-lg text-xs font-extrabold bg-[#4a044e] text-white";
+                wrongBtn.className = "px-3 py-1 rounded-lg text-xs font-extrabold bg-[#fdf2f8] text-[#4a044e] border border-pink-400";
+            } else {
+                wrongBtn.className = "px-3 py-1 rounded-lg text-xs font-extrabold bg-[#4a044e] text-white";
+                allBtn.className = "px-3 py-1 rounded-lg text-xs font-extrabold bg-[#fdf2f8] text-[#4a044e] border border-pink-400";
+            }
+
+            QUESTIONS.forEach(q => {
+                const card = document.getElementById(`q-card-${q.id}`);
+                if (mode === "all") {
+                    card.classList.remove("hidden");
+                } else {
+                    if (card.dataset.status === "wrong") {
+                        card.classList.remove("hidden");
+                    } else {
+                        card.classList.add("hidden");
+                    }
+                }
+            });
+        }
+
+        // Share summary on WhatsApp
+        function shareOnWhatsApp() {
+            const text = encodeURIComponent(window.whatsappShareText || "MUDHOJI HIGH SCHOOL PHALTAN - English F.L.T. 02 Result");
+            window.open(`https://wa.me/?text=${text}`, "_blank", "noopener,noreferrer");
+        }
+
+        // Copy summary text using execCommand fallback for iFrame environments
+        function copyResultText() {
+            const textToCopy = window.whatsappShareText || "";
+            if (!textToCopy) return;
+
+            const tempArea = document.createElement("textarea");
+            tempArea.value = textToCopy;
+            tempArea.setAttribute("readonly", "");
+            tempArea.style.position = "absolute";
+            tempArea.style.left = "-9999px";
+            document.body.appendChild(tempArea);
+            tempArea.select();
+
+            try {
+                document.execCommand("copy");
+                const toast = document.getElementById("copyToast");
+                toast.classList.remove("hidden");
+                setTimeout(() => toast.classList.add("hidden"), 4000);
+            } catch (e) {
+                showMessage("Copy Notice", "Could not copy automatically. Please use WhatsApp button.");
+            } finally {
+                document.body.removeChild(tempArea);
+            }
+        }
+
+        // Reset test to retake
+        function retakeQuiz() {
+            document.getElementById("examForm").reset();
+            document.getElementById("resultDashboard").classList.add("hidden");
+            document.getElementById("submitCard").classList.remove("hidden");
+            hideMessage();
+            renderQuestions();
+            updateSolvedCounter();
+            window.scrollTo({ top: 0, behavior: "smooth" });
+        }
+
+        // Initialize on page load
+        window.addEventListener("DOMContentLoaded", () => {
+            renderQuestions();
+            updateSolvedCounter();
+        });
+    </script>
+</body>
+</html>
